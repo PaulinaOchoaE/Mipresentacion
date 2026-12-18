@@ -1,0 +1,82 @@
+[
+ {
+  "id": "19",
+  "nombre": "Ampolla Reparadora Snail",
+  "categoria": "Skincare",
+  "marca": "Seoul Market",
+  "descripcion": "Repara la barrera cutánea y calma el enrojecimiento.",
+  "precio": "28500.00",
+  "stock": "15",
+  "imagen": "https://i.pinimg.com/736x/c5/25/56/c52556d68968550e57ca7b7639724a3b.jpg"
+ },
+ {
+  "id": "20",
+  "nombre": "Cushion Calmante SPF50",
+  "categoria": "Skincare",
+  "marca": "Seoul Market",
+  "descripcion": "Cobertura ligera con protección solar y efecto calmante.",
+  "precio": "34900.00",
+  "stock": "12",
+  "imagen": "https://i.pinimg.com/736x/41/7b/3c/417b3c59d38ce48e27c50f5e253358c8.jpg"
+ },
+ {
+  "id": "21",
+  "nombre": "Mascarilla en Lámina Rice",
+  "categoria": "Skincare",
+  "marca": "Seoul Market",
+  "descripcion": "Luminosidad instantánea en 15 minutos.",
+  "precio": "3200.00",
+  "stock": "40",
+  "imagen": "https://i.pinimg.com/1200x/20/be/78/20be7877db7623c3213bef261d6a2fa5.jpg"
+ },
+ {
+  "id": "22",
+  "nombre": "Tónico en Bruma Green Tea",
+  "categoria": "Skincare",
+  "marca": "Seoul Market",
+  "descripcion": "Hidratación que refresca la piel todo el día.",
+  "precio": "21700.00",
+  "stock": "20",
+  "imagen": "https://i.pinimg.com/736x/c8/72/19/c872197448ab8a82e4a87c84453b39ff.jpg"
+ },
+ {
+  "id": "23",
+  "nombre": "Sérum Firmeza Ginseng",
+  "categoria": "Skincare",
+  "marca": "Seoul Market",
+  "descripcion": "Concentrado antiedad que mejora la elasticidad.",
+  "precio": "42000.00",
+  "stock": "10",
+  "imagen": "https://i.pinimg.com/736x/06/7b/b2/067bb21869199ed0a2afd6de411b3125.jpg"
+ },
+ {
+  "id": "24",
+  "nombre": "Crema Barrera Cica Balm",
+  "categoria": "Skincare",
+  "marca": "Seoul Market",
+  "descripcion": "Sella la hidratación y refuerza la barrera cutánea.",
+  "precio": "31400.00",
+  "stock": "14",
+  "imagen": "https://i.pinimg.com/736x/14/d0/40/14d0408adbdeaaf33a9c223ad11c7179.jpg"
+ },
+ {
+  "id": "25",
+  "nombre": "Beauty of Joseon Glow Serum",
+  "categoria": "Skincare",
+  "marca": "Beauty of Joseon",
+  "descripcion": "Ilumina la piel y mejora su textura.",
+  "precio": "50000.00",
+  "stock": "8",
+  "imagen": "https://i.pinimg.com/736x/dc/98/2e/dc982e538fd98b88b7f19609faf9fa67.jpg"
+ },
+ {
+  "id": "26",
+  "nombre": "Snail Mucin Power",
+  "categoria": "Skincare",
+  "marca": "Seoul Market",
+  "descripcion": "Repara la barrera cutánea y calma el enrojecimiento.",
+  "precio": "28500.00",
+  "stock": "18",
+  "imagen": "https://i.pinimg.com/736x/f2/92/99/f29299911399da3b95eca3017a64ce95.jpg"
+ }
+]

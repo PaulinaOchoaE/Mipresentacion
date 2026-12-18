@@ -102,10 +102,10 @@ tailwind.config={theme:{extend:{
 
     <nav class="hidden md:flex flex-1 justify-center gap-11 text-base text-neutral-900">
       <a href="Home.html" class="navlink">Inicio</a>
-      <a href="Skincare.html" class="navlink !border-black">Skincare</a>
+      <a href="skincare.html" class="navlink !border-black">Skincare</a>
       <a href="makeup.html" class="navlink">Makeup</a>
-      <a href="Clothing.html" class="navlink">Clothing</a>
-      <a href="About.html" class="navlink">About</a>
+      <a href="clothing.html" class="navlink">Clothing</a>
+      <a href="about.html" class="navlink">About</a>
       <a href="blog.html" class="navlink">Blog</a>
     </nav>
 
@@ -136,10 +136,10 @@ tailwind.config={theme:{extend:{
   <!-- MENÚ MÓVIL -->
   <nav id="mobileNav" class="hidden flex-col bg-white border-t border-line md:hidden text-sm">
     <a href="Home.html" class="px-6 py-3 border-t border-line">Inicio</a>
-    <a href="Skincare.html" class="px-6 py-3 border-t border-line font-medium">Skincare</a>
+    <a href="skincare.html" class="px-6 py-3 border-t border-line font-medium">Skincare</a>
     <a href="makeup.html" class="px-6 py-3 border-t border-line">Makeup</a>
-    <a href="Clothing.html" class="px-6 py-3 border-t border-line">Clothing</a>
-    <a href="About.html" class="px-6 py-3 border-t border-line">About</a>
+    <a href="clothing.html" class="px-6 py-3 border-t border-line">Clothing</a>
+    <a href="about.html" class="px-6 py-3 border-t border-line">About</a>
     <a href="blog.html" class="px-6 py-3 border-t border-line">Blog</a>
   </nav>
 </header>
@@ -219,7 +219,7 @@ tailwind.config={theme:{extend:{
       <div>
         <h4 class="text-[12.5px] text-inksoft tracking-wide mb-3.5">SEOUL MARKET</h4>
         <ul class="space-y-2">
-          <li><a href="About.html">Sobre nosotros</a></li>
+          <li><a href="about.html">Sobre nosotros</a></li>
           <li><a href="blog.html">Blog de piel</a></li>
           <li><a href="#">Contacto</a></li>
         </ul>
@@ -274,7 +274,7 @@ function formatoPrecio(n){
 /* PRODUCTOS DESDE MYSQL (solo Skincare, filtrado en el PHP y en JS) */
 async function cargarProductos(){
   try{
-    const respuesta = await fetch('api/productos.php?categoria=Skincare');
+    const respuesta = await fetch('api/productos.json');
     if(!respuesta.ok) throw new Error('No se pudieron cargar los productos');
 
     const productos = await respuesta.json();
